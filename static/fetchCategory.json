@@ -1,0 +1,37 @@
+[
+  {
+    "collectionId": "pbc_3292755704",
+    "collectionName": "categories",
+    "id": "400c37dxe0gr9ux",
+    "name": "chat",
+    "name_displayed": "Chat"
+  },
+  {
+    "collectionId": "pbc_3292755704",
+    "collectionName": "categories",
+    "id": "ocz68ue8pqwo82n",
+    "name": "windows",
+    "name_displayed": "Windows"
+  },
+  {
+    "collectionId": "pbc_3292755704",
+    "collectionName": "categories",
+    "id": "2nz5w506c7cr8w5",
+    "name": "android",
+    "name_displayed": "Android"
+  },
+  {
+    "collectionId": "pbc_3292755704",
+    "collectionName": "categories",
+    "id": "4958w722o0n034t",
+    "name": " bios",
+    "name_displayed": "BIOS"
+  },
+  {
+    "collectionId": "pbc_3292755704",
+    "collectionName": "categories",
+    "id": "d52y6fy8n363sh9",
+    "name": "procedures",
+    "name_displayed": "Procedures"
+  }
+]
